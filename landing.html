@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title>Grundig</title>
+
+        <link rel="stylesheet" href="css/styles.css">
+        <link rel="stylesheet" href="js/swiper/swiper-bundle.min.css" />
+
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <meta name="viewport" content="width=device-width">
+    </head>
+
+    <body style="margin:0; padding:0">
+
+        <!-- landing wrapper -->
+        <div class="landing-wrapper">
+
+            <div class="landing-welcome">
+                <div class="landing-container">
+                    <div class="landing-welcome-title">Соберите комплект <span>для установки<br> в колонну</span></div>
+                    <div class="landing-welcome-btn"><a href="#landing-catalogue">Выбрать модели</a></div>
+                </div>
+            </div>
+
+            <!-- landing container -->
+            <div class="landing-container">
+
+                <!-- landing section -->
+                <div class="landing-section" id="landing-catalogue">
+                    <script>
+                        var connectors = [
+                            {
+                                "title" : "PSK",
+                                "color" : "white",
+                                "photo" : "img/connectors/PSK.webp",
+                                "mini"  : "img/connectors/PSK-preview.png",
+                                "link"  : "https://grundig.ru/product/komplekt-dlya-ustanovki-v-kolonnu-psk"
+                            },
+
+                            {
+                                "title" : "PSKA",
+                                "color" : "anthracide",
+                                "photo" : "img/connectors/PSKA.webp",
+                                "mini"  : "img/connectors/PSKA-preview.png",
+                                "link"  : "https://grundig.ru/product/komplekt-dlya-ustanovki-v-kolonnu-pska"
+                            },
+
+                            {
+                                "title" : "PSKS",
+                                "color" : "white",
+                                "photo" : "img/connectors/PSKS.webp",
+                                "mini"  : "img/connectors/PSKS-preview.png",
+                                "link"  : "https://grundig.ru/product/komplekt-dlya-ustanovki-v-kolonnu-psks"
+                            },
+
+                            {
+                                "title" : "PSKMG",
+                                "color" : "grey",
+                                "photo" : "img/connectors/PSKMG.webp",
+                                "mini"  : "img/connectors/PSKMG-preview.png",
+                                "link"  : "https://grundig.ru/product/komplekt-dlya-ustanovki-v-kolonnu-pskmg"
+                            }
+                        ];
+                        var drys = [
+                            {
+                                "id"    : "1",
+                                "title" : "GT55723",
+                                "color" : "white",
+                                "photo" : "img/drys/GT55723.webp",
+                                "mini"  : "img/drys/GT55723-preview.png",
+                                "connector" : "PSKS",
+                                "link"  : "https://grundig.ru/product/sushilnaya-mashina-gt55723"
+                            },
+
+                            {
+                                "id"    : "2",
+                                "title" : "GT55724",
+                                "color" : "white",
+                                "photo" : "img/drys/GT55724.webp",
+                                "mini"  : "img/drys/GT55724-preview.png",
+                                "connector" : "PSKS",
+                                "link"  : "https://grundig.ru/product/sushilnaya-mashina-gt55724"
+                            },
+
+                            {
+                                "id"    : "3",
+                                "title" : "GT75824D",
+                                "color" : "white",
+                                "photo" : "img/drys/GT75824D.webp",
+                                "mini"  : "img/drys/GT75824D-preview.png",
+                                "connector" : "PSK",
+                                "link"  : "https://grundig.ru/product/sushilnaya-mashina-gt75824d"
+                            },
+
+                            {
+                                "id"    : "4",
+                                "title" : "GT77824FW",
+                                "color" : "white",
+                                "photo" : "img/drys/GT77824FW.webp",
+                                "mini"  : "img/drys/GT77824FW-preview.png",
+                                "connector" : "PSK",
+                                "link"  : "https://grundig.ru/product/sushilnaya-mashina-gt77824fw"
+                            },
+
+                            {
+                                "id"    : "5",
+                                "title" : "GT55724M",
+                                "color" : "grey",
+                                "photo" : "img/drys/GT55724M.webp",
+                                "mini"  : "img/drys/GT55724M-preview.png",
+                                "connector" : "PSKMG",
+                                "link"  : "https://grundig.ru/product/sushilnaya-mashina-gt55724m"
+                            },
+
+                            {
+                                "id"    : "6",
+                                "title" : "GT7702W",
+                                "color" : "anthracide",
+                                "photo" : "img/drys/GT7702W.webp",
+                                "mini"  : "img/drys/GT7702W-preview.png",
+                                "connector" : "PSKA",
+                                "link"  : "https://grundig.ru/product/sushilnaya-mashina-gt-7702-w"
+                            }
+                        ];
+                        var washes = [
+                            {
+                                "id"    : "1",
+                                "title" : "GW5P56H21W",
+                                "color" : "white",
+                                "depth" : "44,6",
+                                "load"  : "6,5",
+                                "photo" : "img/washes/GW5P56H21W.webp",
+                                "mini"  : "img/washes/GW5P56H21W-preview.png",
+                                "drys"  : ["1", "2"],
+                                "link"  : "https://grundig.ru/product/stiralnaya-mashina-gw5p56h21w"
+                            },
+
+                            {
+                                "id"    : "2",
+                                "title" : "GW5P56H21A",
+                                "color" : "anthracide",
+                                "depth" : "44,6",
+                                "load"  : "6,5",
+                                "photo" : "img/washes/GW5P56H21A.webp",
+                                "mini"  : "img/washes/GW5P56H21A-preview.png",
+                                "drys"  : ["1", "2"],
+                                "link"  : "https://grundig.ru/product/stiralnaya-mashina-gw5p56h21a"
+                            },
+
+                            {
+                                "id"    : "3",
+                                "title" : "GW5P56H21M",
+                                "color" : "grey",
+                                "depth" : "44,6",
+                                "load"  : "6,5",
+                                "photo" : "img/washes/GW5P56H21M.webp",
+                                "mini"  : "img/washes/GW5P56H21M-preview.png",
+                                "drys"  : ["5"],
+                                "link"  : "https://grundig.ru/product/stiralnaya-mashina-gw5p56h21m"
+                            },
+
+                            {
+                                "id"    : "4",
+                                "title" : "GW5P57H21W",
+                                "color" : "white",
+                                "depth" : "49,6",
+                                "load"  : "7,5",
+                                "photo" : "img/washes/GW5P57H21W.webp",
+                                "mini"  : "img/washes/GW5P57H21W-preview.png",
+                                "drys"  : ["1", "2"],
+                                "link"  : "https://grundig.ru/product/stiralnaya-mashina-gw5p57h21w"
+                            },
+
+                            {
+                                "id"    : "5",
+                                "title" : "GW5P57H21A",
+                                "color" : "anthracide",
+                                "depth" : "49,6",
+                                "load"  : "7,5",
+                                "photo" : "img/washes/GW5P57H21A.webp",
+                                "mini"  : "img/washes/GW5P57H21A-preview.png",
+                                "drys"  : ["1", "2"],
+                                "link"  : "https://grundig.ru/product/stiralnaya-mashina-gw5p57h21a"
+                            },
+
+                            {
+                                "id"    : "6",
+                                "title" : "GW5P57H21M",
+                                "color" : "grey",
+                                "depth" : "49,6",
+                                "load"  : "7,5",
+                                "photo" : "img/washes/GW5P57H21M.webp",
+                                "mini"  : "img/washes/GW5P57H21M-preview.png",
+                                "drys"  : ["5"],
+                                "link"  : "https://grundig.ru/product/stiralnaya-mashina-gw5p57h21m"
+                            },
+
+                            {
+                                "id"    : "7",
+                                "title" : "GW7P77H21W",
+                                "color" : "white",
+                                "depth" : "49,6",
+                                "load"  : "7,5",
+                                "photo" : "img/washes/GW7P77H21W.webp",
+                                "mini"  : "img/washes/GW7P77H21W-preview.png",
+                                "drys"  : ["1", "2"],
+                                "link"  : "https://grundig.ru/product/stiralnaya-mashina-gw7p77h21w"
+                            },
+
+                            {
+                                "id"    : "8",
+                                "title" : "GW7P77H21A",
+                                "color" : "anthracide",
+                                "depth" : "49,6",
+                                "load"  : "7,5",
+                                "photo" : "img/washes/GW7P77H21A.webp",
+                                "mini"  : "img/washes/GW7P77H21A-preview.png",
+                                "drys"  : ["1", "2"],
+                                "link"  : "https://grundig.ru/product/stiralnaya-mashina-gw7p77h21a"
+                            },
+
+                            {
+                                "id"    : "9",
+                                "title" : "GW7P77H21M",
+                                "color" : "grey",
+                                "depth" : "49,6",
+                                "load"  : "7,5",
+                                "photo" : "img/washes/GW7P77H21M.webp",
+                                "mini"  : "img/washes/GW7P77H21M-preview.png",
+                                "drys"  : ["5"],
+                                "link"  : "https://grundig.ru/product/stiralnaya-mashina-gw7p77h21m"
+                            },
+
+                            {
+                                "id"    : "10",
+                                "title" : "GWP810616WW",
+                                "color" : "white",
+                                "depth" : "58",
+                                "load"  : "10",
+                                "photo" : "img/washes/GWP810616WW.webp",
+                                "mini"  : "img/washes/GWP810616WW-preview.png",
+                                "drys"  : ["1", "2", "3", "4"],
+                                "link"  : "https://grundig.ru/product/stiralnaya-mashina-gwp810616ww"
+                            },
+
+                            {
+                                "id"    : "11",
+                                "title" : "GWIP7104A",
+                                "color" : "anthracide",
+                                "depth" : "59",
+                                "load"  : "10",
+                                "photo" : "img/washes/GWIP7104A.webp",
+                                "mini"  : "img/washes/GWIP7104A-preview.png",
+                                "drys"  : ["6"],
+                                "link"  : "https://grundig.ru/product/stiralnaya-mashina-gwip7104a"
+                            }
+                        ];
+                    </script>
+                    <div class="landing-section-title">Подберите <span>комплект</span></div>
+                    <div class="landing-catalogue-container">
+                        <div class="landing-catalogue-menu">
+                            <div class="landing-catalogue-menu-back"><svg viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M17.4969 22.0671L10.4297 14.9999L17.4969 7.93274L18.8141 9.24993L13.0641 14.9999L18.8141 20.7499L17.4969 22.0671Z" /></svg><span>Назад</span></div>
+                            <div class="landing-catalogue-menu-list">
+                                <div class="landing-catalogue-menu-item active">
+                                    <div class="landing-catalogue-menu-item-number"><span>1</span><svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M17.0121 28.9553L31.1658 14.8016L28.9474 12.5832L17.0121 24.5184L11.0121 18.5184L8.79368 20.7368L17.0121 28.9553ZM20.0037 40C17.2374 40 14.6372 39.4751 12.2032 38.4253C9.76912 37.3754 7.65193 35.9507 5.85158 34.1511C4.05123 32.3514 2.62579 30.2351 1.57526 27.8021C0.525087 25.3691 0 22.7696 0 20.0037C0 17.2374 0.524912 14.6372 1.57474 12.2032C2.62456 9.76912 4.0493 7.65193 5.84895 5.85158C7.6486 4.05123 9.76491 2.62579 12.1979 1.57526C14.6309 0.525087 17.2304 0 19.9963 0C22.7626 0 25.3628 0.524911 27.7968 1.57474C30.2309 2.62456 32.3481 4.0493 34.1484 5.84895C35.9488 7.6486 37.3742 9.76491 38.4247 12.1979C39.4749 14.6309 40 17.2304 40 19.9963C40 22.7626 39.4751 25.3628 38.4253 27.7968C37.3754 30.2309 35.9507 32.3481 34.1511 34.1484C32.3514 35.9488 30.2351 37.3742 27.8021 38.4247C25.3691 39.4749 22.7696 40 20.0037 40Z" /></svg></div>
+                                    <div class="landing-catalogue-menu-item-text" data-default="Выберите<br> стиральную машину">Выберите<br> стиральную машину</div>
+                                </div>
+                                <div class="landing-catalogue-menu-item">
+                                    <div class="landing-catalogue-menu-item-number"><span>2</span><svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M17.0121 28.9553L31.1658 14.8016L28.9474 12.5832L17.0121 24.5184L11.0121 18.5184L8.79368 20.7368L17.0121 28.9553ZM20.0037 40C17.2374 40 14.6372 39.4751 12.2032 38.4253C9.76912 37.3754 7.65193 35.9507 5.85158 34.1511C4.05123 32.3514 2.62579 30.2351 1.57526 27.8021C0.525087 25.3691 0 22.7696 0 20.0037C0 17.2374 0.524912 14.6372 1.57474 12.2032C2.62456 9.76912 4.0493 7.65193 5.84895 5.85158C7.6486 4.05123 9.76491 2.62579 12.1979 1.57526C14.6309 0.525087 17.2304 0 19.9963 0C22.7626 0 25.3628 0.524911 27.7968 1.57474C30.2309 2.62456 32.3481 4.0493 34.1484 5.84895C35.9488 7.6486 37.3742 9.76491 38.4247 12.1979C39.4749 14.6309 40 17.2304 40 19.9963C40 22.7626 39.4751 25.3628 38.4253 27.7968C37.3754 30.2309 35.9507 32.3481 34.1511 34.1484C32.3514 35.9488 30.2351 37.3742 27.8021 38.4247C25.3691 39.4749 22.7696 40 20.0037 40Z" /></svg></div>
+                                    <div class="landing-catalogue-menu-item-text" data-default="Выберите<br> сушильную машину">Выберите<br> сушильную машину</div>
+                                </div>
+                                <div class="landing-catalogue-menu-item">
+                                    <div class="landing-catalogue-menu-item-number"><span>3</span><svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M17.0121 28.9553L31.1658 14.8016L28.9474 12.5832L17.0121 24.5184L11.0121 18.5184L8.79368 20.7368L17.0121 28.9553ZM20.0037 40C17.2374 40 14.6372 39.4751 12.2032 38.4253C9.76912 37.3754 7.65193 35.9507 5.85158 34.1511C4.05123 32.3514 2.62579 30.2351 1.57526 27.8021C0.525087 25.3691 0 22.7696 0 20.0037C0 17.2374 0.524912 14.6372 1.57474 12.2032C2.62456 9.76912 4.0493 7.65193 5.84895 5.85158C7.6486 4.05123 9.76491 2.62579 12.1979 1.57526C14.6309 0.525087 17.2304 0 19.9963 0C22.7626 0 25.3628 0.524911 27.7968 1.57474C30.2309 2.62456 32.3481 4.0493 34.1484 5.84895C35.9488 7.6486 37.3742 9.76491 38.4247 12.1979C39.4749 14.6309 40 17.2304 40 19.9963C40 22.7626 39.4751 25.3628 38.4253 27.7968C37.3754 30.2309 35.9507 32.3481 34.1511 34.1484C32.3514 35.9488 30.2351 37.3742 27.8021 38.4247C25.3691 39.4749 22.7696 40 20.0037 40Z" /></svg></div>
+                                    <div class="landing-catalogue-menu-item-text" data-default="Соединительный комплект,<br> который вам подходит">Соединительный комплект,<br> который вам подходит</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="landing-catalogue-steps">
+                            <div class="landing-catalogue-step active">
+                                <div class="landing-catalogue-wash">
+                                    <a href="#" class="landing-catalogue-wash-filter-link"><svg viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13.75 8.74998V7.25003H16.75V3.25003H18.25V7.25003H21.25V8.74998H13.75ZM16.75 20.75V11.25H18.25V20.75H16.75ZM6.75 20.75V16.75H3.75V15.25H11.25V16.75H8.24995V20.75H6.75ZM6.75 12.75V3.25003H8.24995V12.75H6.75Z" /></svg>Фильтр</a>
+                                    <div class="landing-catalogue-wash-filter">
+                                        <div class="landing-catalogue-wash-filter-header">
+                                            <div class="landing-catalogue-wash-filter-title">Фильтр</div>
+                                            <a href="#" class="landing-catalogue-wash-filter-close"><svg viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.1282 4.65723L13.2209 12.5645L21.1272 20.4707L19.97 21.6279L12.0637 13.7217L4.15747 21.6279L3.00024 20.4707L10.9065 12.5645L2.99927 4.65723L4.15649 3.5L12.0637 11.4072L19.9709 3.5L21.1282 4.65723Z" /></svg></a>
+                                        </div>
+                                        <form action="#" method="post">
+                                            <div class="landing-catalogue-wash-filter-content">
+                                                <div class="landing-catalogue-wash-filter-group">
+                                                    <div class="landing-catalogue-wash-filter-group-title"><span>Цвет</span><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.99998 6.34617L15.6538 12L9.99998 17.6538L8.94616 16.6L13.5462 12L8.94616 7.4L9.99998 6.34617Z" /></svg></div>
+                                                    <div class="landing-catalogue-wash-filter-group-content">
+                                                        <div class="landing-catalogue-wash-filter-checkboxes landing-catalogue-wash-filter-color">
+                                                            <div class="landing-catalogue-wash-filter-checkbox"><label><input type="checkbox" name="color" value="white"><span><img src="img/landing-color-1.svg" alt="">Белый</span></label></div>
+                                                            <div class="landing-catalogue-wash-filter-checkbox"><label><input type="checkbox" name="color" value="anthracide"><span><img src="img/landing-color-2.svg" alt="">Антрацит</span></label></div>
+                                                            <div class="landing-catalogue-wash-filter-checkbox"><label><input type="checkbox" name="color" value="grey"><span><img src="img/landing-color-3.svg" alt="">Манхэтэн Грей</span></label></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="landing-catalogue-wash-filter-group-params"></div>
+                                                    <a href="#" class="landing-catalogue-wash-filter-group-close"><svg viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.1282 4.65723L13.2209 12.5645L21.1272 20.4707L19.97 21.6279L12.0637 13.7217L4.15747 21.6279L3.00024 20.4707L10.9065 12.5645L2.99927 4.65723L4.15649 3.5L12.0637 11.4072L19.9709 3.5L21.1282 4.65723Z" /></svg></a>
+                                                </div>
+                                                <div class="landing-catalogue-wash-filter-group">
+                                                    <div class="landing-catalogue-wash-filter-group-title"><span>Глубина, см</span><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.99998 6.34617L15.6538 12L9.99998 17.6538L8.94616 16.6L13.5462 12L8.94616 7.4L9.99998 6.34617Z" /></svg></div>
+                                                    <div class="landing-catalogue-wash-filter-group-content">
+                                                        <div class="landing-catalogue-wash-filter-checkboxes landing-catalogue-wash-filter-depth">
+                                                            <div class="landing-catalogue-wash-filter-checkbox"><label><input type="checkbox" name="depth" value="44,6"><span>44,6</span></label></div>
+                                                            <div class="landing-catalogue-wash-filter-checkbox"><label><input type="checkbox" name="depth" value="49,6"><span>49,6</span></label></div>
+                                                            <div class="landing-catalogue-wash-filter-checkbox"><label><input type="checkbox" name="depth" value="58"><span>58</span></label></div>
+                                                            <div class="landing-catalogue-wash-filter-checkbox"><label><input type="checkbox" name="depth" value="59"><span>59</span></label></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="landing-catalogue-wash-filter-group-params"></div>
+                                                    <a href="#" class="landing-catalogue-wash-filter-group-close"><svg viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.1282 4.65723L13.2209 12.5645L21.1272 20.4707L19.97 21.6279L12.0637 13.7217L4.15747 21.6279L3.00024 20.4707L10.9065 12.5645L2.99927 4.65723L4.15649 3.5L12.0637 11.4072L19.9709 3.5L21.1282 4.65723Z" /></svg></a>
+                                                </div>
+                                                <div class="landing-catalogue-wash-filter-group">
+                                                    <div class="landing-catalogue-wash-filter-group-title"><span>Объем загрузки, кг</span><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.99998 6.34617L15.6538 12L9.99998 17.6538L8.94616 16.6L13.5462 12L8.94616 7.4L9.99998 6.34617Z" /></svg></div>
+                                                    <div class="landing-catalogue-wash-filter-group-content">
+                                                        <div class="landing-catalogue-wash-filter-checkboxes landing-catalogue-wash-filter-load">
+                                                            <div class="landing-catalogue-wash-filter-checkbox"><label><input type="checkbox" name="load" value="6,5"><span>6,5</span></label></div>
+                                                            <div class="landing-catalogue-wash-filter-checkbox"><label><input type="checkbox" name="load" value="7,5"><span>7,5</span></label></div>
+                                                            <div class="landing-catalogue-wash-filter-checkbox"><label><input type="checkbox" name="load" value="10"><span>10</span></label></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="landing-catalogue-wash-filter-group-params"></div>
+                                                    <a href="#" class="landing-catalogue-wash-filter-group-close"><svg viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.1282 4.65723L13.2209 12.5645L21.1272 20.4707L19.97 21.6279L12.0637 13.7217L4.15747 21.6279L3.00024 20.4707L10.9065 12.5645L2.99927 4.65723L4.15649 3.5L12.0637 11.4072L19.9709 3.5L21.1282 4.65723Z" /></svg></a>
+                                                </div>
+                                            </div>
+                                            <div class="landing-catalogue-wash-filter-ctrl">
+                                                <a href="#" class="landing-catalogue-wash-filter-cancel">Отмена</a>
+                                                <a href="#" class="landing-catalogue-wash-filter-apply">Применить</a>
+                                            </div>
+                                        </form>
+                                    </div>
+                                    <div class="landing-catalogue-wash-slider" data-title="Стиральная машина" data-select="Выбрать"></div>
+                                    <div class="landing-catalogue-wash-slider-empty">
+                                        <div class="landing-catalogue-wash-slider-empty-item">
+                                            <div class="landing-catalogue-wash-slider-empty-img"><img src="img/landing-catalogue-empty.svg" alt=""></div>
+                                            <div class="landing-catalogue-wash-slider-empty-title">К&nbsp;сожалению, по&nbsp;выбранным параметрам ничего не&nbsp;найдено</div>
+                                            <div class="landing-catalogue-wash-slider-empty-text">Попробуйте применить другие параметры фильтрации</div>
+                                            <div class="landing-catalogue-wash-slider-empty-btn"><a href="#">Сбросить фильтры</a></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="landing-catalogue-step">
+                                <div class="landing-catalogue-dry-slider" data-title="Сушильная машина" data-select="Выбрать"></div>
+                            </div>
+                            <div class="landing-catalogue-step">
+                                <div class="landing-catalogue-connector" data-title="Комплект для установки<br> в колонну" data-subtitle="для Grundig" data-select="Выбрать"></div>
+                            </div>
+                            <div class="landing-catalogue-step">
+                                <div class="landing-catalogue-success">
+                                    <div class="landing-catalogue-success-icon"><img src="img/landing-catalogue-success.svg" alt=""></div>
+                                    <div class="landing-catalogue-success-text">Ваш комплект для&nbsp;установку в&nbsp;колонну готов</div>
+                                </div>
+                                <div class="landing-catalogue-success-ctrl">
+                                    <a href="#" class="landing-catalogue-success-reset"><svg viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M17.4969 22.0671L10.4297 14.9999L17.4969 7.93274L18.8141 9.24993L13.0641 14.9999L18.8141 20.7499L17.4969 22.0671Z" /></svg>Начать сначала</a>
+                                    <a href="#landing-result" class="landing-catalogue-success-result">Посмотреть весь комплект</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- landing section END -->
+
+                <!-- landing section -->
+                <div class="landing-section" id="landing-result">
+                    <div class="landing-section-title">Оцените вид <span>в интерьере</span></div>
+                    <div class="landing-section-anonce">Взгляните, как техника будет смотреться в&nbsp;разных местах установки и&nbsp;интерьерных решениях.</div>
+                    <div class="landing-result-container">
+                        <div class="landing-result-list">
+                            <div class="swiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <div class="landing-result-item">
+                                            <div class="landing-result-item-bg"><img src="img/landing-result-1.jpg" alt=""></div>
+                                            <div class="landing-result-item-content">
+                                                <div class="landing-result-item-dry">
+                                                    <img src="" alt="">
+                                                    <div class="landing-result-item-hint">
+                                                        <div class="landing-result-item-hint-icon"></div>
+                                                        <div class="landing-result-item-hint-content">
+                                                            <div class="landing-result-item-hint-photo"><img src="" alt=""></div>
+                                                            <div class="landing-result-item-hint-text">
+                                                                <div class="landing-result-item-hint-title"></div>
+                                                                <div class="landing-result-item-hint-btn"><a href="#" target="_blank">Подробнее</a></div>
+                                                            </div>
+                                                            <div class="landing-result-item-hint-close"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.1282 4.15723L13.2209 12.0645L21.1272 19.9707L19.97 21.1279L12.0637 13.2217L4.15747 21.1279L3.00024 19.9707L10.9065 12.0645L2.99927 4.15723L4.15649 3L12.0637 10.9072L19.9709 3L21.1282 4.15723Z" /></svg></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="landing-result-item-connect">
+                                                    <img src="" alt="">
+                                                    <div class="landing-result-item-hint">
+                                                        <div class="landing-result-item-hint-icon"></div>
+                                                        <div class="landing-result-item-hint-content">
+                                                            <div class="landing-result-item-hint-photo"><img src="" alt=""></div>
+                                                            <div class="landing-result-item-hint-text">
+                                                                <div class="landing-result-item-hint-title"></div>
+                                                                <div class="landing-result-item-hint-btn"><a href="#" target="_blank">Подробнее</a></div>
+                                                            </div>
+                                                            <div class="landing-result-item-hint-close"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.1282 4.15723L13.2209 12.0645L21.1272 19.9707L19.97 21.1279L12.0637 13.2217L4.15747 21.1279L3.00024 19.9707L10.9065 12.0645L2.99927 4.15723L4.15649 3L12.0637 10.9072L19.9709 3L21.1282 4.15723Z" /></svg></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="landing-result-item-wash">
+                                                    <img src="" alt="">
+                                                    <div class="landing-result-item-hint">
+                                                        <div class="landing-result-item-hint-icon"></div>
+                                                        <div class="landing-result-item-hint-content">
+                                                            <div class="landing-result-item-hint-photo"><img src="" alt=""></div>
+                                                            <div class="landing-result-item-hint-text">
+                                                                <div class="landing-result-item-hint-title"></div>
+                                                                <div class="landing-result-item-hint-btn"><a href="#" target="_blank">Подробнее</a></div>
+                                                            </div>
+                                                            <div class="landing-result-item-hint-close"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.1282 4.15723L13.2209 12.0645L21.1272 19.9707L19.97 21.1279L12.0637 13.2217L4.15747 21.1279L3.00024 19.9707L10.9065 12.0645L2.99927 4.15723L4.15649 3L12.0637 10.9072L19.9709 3L21.1282 4.15723Z" /></svg></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="landing-result-item">
+                                            <div class="landing-result-item-bg"><img src="img/landing-result-2.jpg" alt=""></div>
+                                            <div class="landing-result-item-content">
+                                                <div class="landing-result-item-dry">
+                                                    <img src="" alt="">
+                                                    <div class="landing-result-item-hint">
+                                                        <div class="landing-result-item-hint-icon"></div>
+                                                        <div class="landing-result-item-hint-content">
+                                                            <div class="landing-result-item-hint-photo"><img src="" alt=""></div>
+                                                            <div class="landing-result-item-hint-text">
+                                                                <div class="landing-result-item-hint-title"></div>
+                                                                <div class="landing-result-item-hint-btn"><a href="#" target="_blank">Подробнее</a></div>
+                                                            </div>
+                                                            <div class="landing-result-item-hint-close"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.1282 4.15723L13.2209 12.0645L21.1272 19.9707L19.97 21.1279L12.0637 13.2217L4.15747 21.1279L3.00024 19.9707L10.9065 12.0645L2.99927 4.15723L4.15649 3L12.0637 10.9072L19.9709 3L21.1282 4.15723Z" /></svg></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="landing-result-item-connect">
+                                                    <img src="" alt="">
+                                                    <div class="landing-result-item-hint">
+                                                        <div class="landing-result-item-hint-icon"></div>
+                                                        <div class="landing-result-item-hint-content">
+                                                            <div class="landing-result-item-hint-photo"><img src="" alt=""></div>
+                                                            <div class="landing-result-item-hint-text">
+                                                                <div class="landing-result-item-hint-title"></div>
+                                                                <div class="landing-result-item-hint-btn"><a href="#" target="_blank">Подробнее</a></div>
+                                                            </div>
+                                                            <div class="landing-result-item-hint-close"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.1282 4.15723L13.2209 12.0645L21.1272 19.9707L19.97 21.1279L12.0637 13.2217L4.15747 21.1279L3.00024 19.9707L10.9065 12.0645L2.99927 4.15723L4.15649 3L12.0637 10.9072L19.9709 3L21.1282 4.15723Z" /></svg></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="landing-result-item-wash">
+                                                    <img src="" alt="">
+                                                    <div class="landing-result-item-hint">
+                                                        <div class="landing-result-item-hint-icon"></div>
+                                                        <div class="landing-result-item-hint-content">
+                                                            <div class="landing-result-item-hint-photo"><img src="" alt=""></div>
+                                                            <div class="landing-result-item-hint-text">
+                                                                <div class="landing-result-item-hint-title"></div>
+                                                                <div class="landing-result-item-hint-btn"><a href="#" target="_blank">Подробнее</a></div>
+                                                            </div>
+                                                            <div class="landing-result-item-hint-close"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.1282 4.15723L13.2209 12.0645L21.1272 19.9707L19.97 21.1279L12.0637 13.2217L4.15747 21.1279L3.00024 19.9707L10.9065 12.0645L2.99927 4.15723L4.15649 3L12.0637 10.9072L19.9709 3L21.1282 4.15723Z" /></svg></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="landing-result-item">
+                                            <div class="landing-result-item-bg"><img src="img/landing-result-3.jpg" alt=""></div>
+                                            <div class="landing-result-item-content">
+                                                <div class="landing-result-item-dry">
+                                                    <img src="" alt="">
+                                                    <div class="landing-result-item-hint">
+                                                        <div class="landing-result-item-hint-icon"></div>
+                                                        <div class="landing-result-item-hint-content">
+                                                            <div class="landing-result-item-hint-photo"><img src="" alt=""></div>
+                                                            <div class="landing-result-item-hint-text">
+                                                                <div class="landing-result-item-hint-title"></div>
+                                                                <div class="landing-result-item-hint-btn"><a href="#" target="_blank">Подробнее</a></div>
+                                                            </div>
+                                                            <div class="landing-result-item-hint-close"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.1282 4.15723L13.2209 12.0645L21.1272 19.9707L19.97 21.1279L12.0637 13.2217L4.15747 21.1279L3.00024 19.9707L10.9065 12.0645L2.99927 4.15723L4.15649 3L12.0637 10.9072L19.9709 3L21.1282 4.15723Z" /></svg></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="landing-result-item-connect">
+                                                    <img src="" alt="">
+                                                    <div class="landing-result-item-hint">
+                                                        <div class="landing-result-item-hint-icon"></div>
+                                                        <div class="landing-result-item-hint-content">
+                                                            <div class="landing-result-item-hint-photo"><img src="" alt=""></div>
+                                                            <div class="landing-result-item-hint-text">
+                                                                <div class="landing-result-item-hint-title"></div>
+                                                                <div class="landing-result-item-hint-btn"><a href="#" target="_blank">Подробнее</a></div>
+                                                            </div>
+                                                            <div class="landing-result-item-hint-close"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.1282 4.15723L13.2209 12.0645L21.1272 19.9707L19.97 21.1279L12.0637 13.2217L4.15747 21.1279L3.00024 19.9707L10.9065 12.0645L2.99927 4.15723L4.15649 3L12.0637 10.9072L19.9709 3L21.1282 4.15723Z" /></svg></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="landing-result-item-wash">
+                                                    <img src="" alt="">
+                                                    <div class="landing-result-item-hint">
+                                                        <div class="landing-result-item-hint-icon"></div>
+                                                        <div class="landing-result-item-hint-content">
+                                                            <div class="landing-result-item-hint-photo"><img src="" alt=""></div>
+                                                            <div class="landing-result-item-hint-text">
+                                                                <div class="landing-result-item-hint-title"></div>
+                                                                <div class="landing-result-item-hint-btn"><a href="#" target="_blank">Подробнее</a></div>
+                                                            </div>
+                                                            <div class="landing-result-item-hint-close"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.1282 4.15723L13.2209 12.0645L21.1272 19.9707L19.97 21.1279L12.0637 13.2217L4.15747 21.1279L3.00024 19.9707L10.9065 12.0645L2.99927 4.15723L4.15649 3L12.0637 10.9072L19.9709 3L21.1282 4.15723Z" /></svg></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="landing-result-item">
+                                            <div class="landing-result-item-bg"><img src="img/landing-result-4.jpg" alt=""></div>
+                                            <div class="landing-result-item-content">
+                                                <div class="landing-result-item-dry">
+                                                    <img src="" alt="">
+                                                    <div class="landing-result-item-hint">
+                                                        <div class="landing-result-item-hint-icon"></div>
+                                                        <div class="landing-result-item-hint-content">
+                                                            <div class="landing-result-item-hint-photo"><img src="" alt=""></div>
+                                                            <div class="landing-result-item-hint-text">
+                                                                <div class="landing-result-item-hint-title"></div>
+                                                                <div class="landing-result-item-hint-btn"><a href="#" target="_blank">Подробнее</a></div>
+                                                            </div>
+                                                            <div class="landing-result-item-hint-close"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.1282 4.15723L13.2209 12.0645L21.1272 19.9707L19.97 21.1279L12.0637 13.2217L4.15747 21.1279L3.00024 19.9707L10.9065 12.0645L2.99927 4.15723L4.15649 3L12.0637 10.9072L19.9709 3L21.1282 4.15723Z" /></svg></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="landing-result-item-connect">
+                                                    <img src="" alt="">
+                                                    <div class="landing-result-item-hint">
+                                                        <div class="landing-result-item-hint-icon"></div>
+                                                        <div class="landing-result-item-hint-content">
+                                                            <div class="landing-result-item-hint-photo"><img src="" alt=""></div>
+                                                            <div class="landing-result-item-hint-text">
+                                                                <div class="landing-result-item-hint-title"></div>
+                                                                <div class="landing-result-item-hint-btn"><a href="#" target="_blank">Подробнее</a></div>
+                                                            </div>
+                                                            <div class="landing-result-item-hint-close"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.1282 4.15723L13.2209 12.0645L21.1272 19.9707L19.97 21.1279L12.0637 13.2217L4.15747 21.1279L3.00024 19.9707L10.9065 12.0645L2.99927 4.15723L4.15649 3L12.0637 10.9072L19.9709 3L21.1282 4.15723Z" /></svg></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="landing-result-item-wash">
+                                                    <img src="" alt="">
+                                                    <div class="landing-result-item-hint">
+                                                        <div class="landing-result-item-hint-icon"></div>
+                                                        <div class="landing-result-item-hint-content">
+                                                            <div class="landing-result-item-hint-photo"><img src="" alt=""></div>
+                                                            <div class="landing-result-item-hint-text">
+                                                                <div class="landing-result-item-hint-title"></div>
+                                                                <div class="landing-result-item-hint-btn"><a href="#" target="_blank">Подробнее</a></div>
+                                                            </div>
+                                                            <div class="landing-result-item-hint-close"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.1282 4.15723L13.2209 12.0645L21.1272 19.9707L19.97 21.1279L12.0637 13.2217L4.15747 21.1279L3.00024 19.9707L10.9065 12.0645L2.99927 4.15723L4.15649 3L12.0637 10.9072L19.9709 3L21.1282 4.15723Z" /></svg></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-button-prev"><svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M23.7695 29.9999L35.2695 41.4999L33.5002 43.2693L20.2308 29.9999L33.5002 16.7305L35.2695 18.4999L23.7695 29.9999Z" /></svg></div>
+                            <div class="swiper-button-next"><svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M36.2305 30.0001L24.7305 18.5001L26.4998 16.7307L39.7692 30.0001L26.4998 43.2695L24.7305 41.5001L36.2305 30.0001Z" /></svg></div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- landing section END -->
+
+            </div>
+            <!-- landing container END -->
+
+        </div>
+        <!-- landing wrapper END -->
+
+        <script src="js/jquery-3.4.1.min.js"></script>
+        <script src="js/swiper/swiper-bundle.min.js"></script>
+        <script src="js/tools.js"></script>
+
+    </body>
+</html>
